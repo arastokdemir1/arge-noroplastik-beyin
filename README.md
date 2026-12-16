@@ -1,6 +1,5 @@
 # ArGe: sinek beyni esinli, büyüyebilen bir beyin araştırması
 
-**Durum:** Taslak, yalnız yerelde hazırlandı. Henüz yayımlanmadı.
 **Kısa İngilizce özet aşağıda (English summary below).**
 
 ## Ne yapıyoruz?
@@ -61,13 +60,12 @@ Bu depo yalnız **tanıtım ve sonuç özetidir.** Kaynak kod, parametre dosyala
 
 Çalışmada kullanılan açık veri kaynakları aşağıdadır. Bu depo bu verilerin kendisini ya da türevi tabloları dağıtmaz; yalnız bu verilerden elde edilen davranış sonuçlarının özetini ve grafiklerini içerir.
 
-- **Male CNS v1.0** (erkek sinek merkezi sinir sistemi bağlantı haritası), lisans **CC BY 4.0**. Atıf: Berg ve ark. (2026), *Cell* 189(18):5504, doi:10.1016/j.cell.2026.08.015. Bu depodaki grafikler ve sayılar bu veriden hesaplanan sonuçlardır; veri üzerinde bu laboratuvar tarafından işleme yapılmıştır (devre çıkarımı, ağırlık ölçekleme, simülasyon).
-- **FlyWire (FAFB beyni, sürüm 783)**, resmi sayfaya göre lisans **CC BY-NC 4.0** (yalnız ticari olmayan kullanım). Laboratuvar bu veriyi yalnız araştırma ve karşılaştırma için kullanır. Atıf: Dorkenwald ve ark. (2024), *Nature*, doi:10.1038/s41586-024-07558-y; Schlegel ve ark. (2024), *Nature*, doi:10.1038/s41586-024-07686-5; temel EM görüntüleri: Zheng ve ark. (2018), *Cell*. Bu depoda FlyWire türevi veri ya da tablo yoktur; FlyWire devresiyle ilgili yalnız toplu davranış sayıları (kaçış oranı gibi) bulunur.
+- **Male CNS v1.0** (erkek sinek merkezi sinir sistemi bağlantı haritası), lisans **CC BY 4.0**. Atıf: Berg ve ark. (2026), "Sexual dimorphism in the complete Drosophila male central nervous system connectome", *Cell* 189(18):5504–5526.e15, doi:10.1016/j.cell.2026.08.015. Bu depodaki grafikler ve sayılar bu veriden hesaplanan sonuçlardır; veri üzerinde bu laboratuvar tarafından işleme yapılmıştır (devre çıkarımı, ağırlık ölçekleme, simülasyon).
+- **FlyWire (FAFB beyni, sürüm 783)**: FlyWire kullanım koşulları ve atıf kurallarına uygun, ticari olmayan araştırma kullanımı. Laboratuvar bu veriyi yalnız araştırma ve karşılaştırma için kullanır. Atıf: Dorkenwald ve ark. (2024), *Nature*, doi:10.1038/s41586-024-07558-y; Schlegel ve ark. (2024), "Whole-brain annotation and multi-connectome cell typing of Drosophila", *Nature*, doi:10.1038/s41586-024-07686-5; temel EM görüntüleri: Zheng ve ark. (2018), *Cell*. Bu depoda FlyWire türevi veri ya da tablo yoktur; FlyWire devresiyle ilgili yalnız toplu davranış sayıları (kaçış oranı gibi) bulunur.
 - **FlyWire üstünde atımlı model:** Shiu ve ark. (2024), *Nature*; nöron modeli ve ağırlık kuralı bu çalışmadan uyarlanmıştır.
 - **Koku yanıtları:** DoOR.data (Münch ve Galizia), lisans **CC BY-SA 4.0**; Münch ve Galizia (2016), *Sci Rep* 6:21841. İçindeki Hallem ve Carlson (2006) verileri bu kaynak üzerinden kullanıldı. Bu depo koku tablosu içermez.
 - **Hemibrain v1.2** (CC BY 4.0): Scheffer ve ark. (2020), *eLife*, doi:10.7554/eLife.57443. Yalnız karşılaştırma için bakıldı.
 
-Bu atıf satırları lisans metni değildir; yayımlamadan önce her lisansın güncel resmî sayfası bir kez daha doğrulanmalıdır.
 
 ## English summary
 
@@ -82,4 +80,4 @@ ArGe is a small research lab building a **spiking, local-learning, LLM-free** ar
 - *Compass accuracy:* a light-based correction halved the heading error, but the homing criterion was not met ("borderline").
 - *Gated gain:* increases trap escape but lowers safe-goal reaching: reported as a **trade-off**, not as success.
 
-**Open problems:** one-trial learning, low absolute reflex success, homing criterion, near-field behaviour of a steering population (PFL3), gain/safety trade-offs, small network counts. This repository contains **no source code, parameter files, raw data, or connectome-derived tables**; attribution and licence notes are listed above. All materials are drafts pending the lab owner's approval for publication.
+**Open problems:** one-trial learning, low absolute reflex success, homing criterion, near-field behaviour of a steering population (PFL3), gain/safety trade-offs, small network counts. This repository contains **no source code, parameter files, raw data, or connectome-derived tables**; attribution and licence notes are listed above.

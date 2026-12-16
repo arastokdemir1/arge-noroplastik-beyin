@@ -32,7 +32,7 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 - **Yön sonucu bir varsayıma bağlı:** "daha etkin tarafın karşısına sıçra". Varsayım sonuçtan önce konuldu ve bütün ağlara aynen uygulandı; başka eşlemeler denenmedi.
 - **İstatistik birimi.** FlyWire'ın beş "ağı" aynı haritanın farklı retinotopi atamaları; bağımsız biyolojik tekrar değil.
 - Elektriksel sinapslar (dev lif yolunun önemli kısmı) elektron mikroskobu verisinde görünmez; modelde yok.
-- FlyWire lisansı ticari olmayan kullanım içindir; bu sonuçlar yalnız araştırma amaçlıdır.
+- FlyWire verisi FlyWire kullanım koşulları ve atıf kurallarına uygun, ticari olmayan araştırma amacıyla kullanıldı.
 
 ![A1](../gorseller/a1_kacis_malecns.png)
 
