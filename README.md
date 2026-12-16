@@ -43,10 +43,29 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 
 *A1: Male CNS devresi (mavi), bağlantıları karıştırılmış kontrol (turuncu) ve rastgele ağlar (yeşil). Soluk noktalar ayar ızgarası, dolu nokta seçilen ayar.*
 
-Örnek video kareleri (tıklayınca kısa video açılır):
+## Videolar
 
-[![MB-H](gorseller/mbh_iki_ceza_kare.png)](gorseller/mbh_iki_ceza_ornek.mp4)
-[![Pusula](gorseller/pusula_e3_kare.png)](gorseller/pusula_e3_ornek.mp4)
+Benzetimlerden tekrar videoları. Önizlemeler ilk birkaç saniyedir; tıklayınca tam video açılır. Başarılı örneklerin yanında başarısız olanlar da bilerek konmuştur.
+
+| Kaçış: gerçek devre | Kaçış: karıştırılmış kontrol |
+|---|---|
+| [![A1 Male CNS](videolar/onizleme/a1_malecns_gercek_tehdit_kacti.gif)](videolar/a1_malecns_gercek_tehdit_kacti.mp4) | [![A1 karıştırılmış](videolar/onizleme/a1_karistirilmis_gercek_tehdit_kacti.gif)](videolar/a1_karistirilmis_gercek_tehdit_kacti.mp4) |
+| **İki cezadan sonra koku seçimi** | **Pusula ve eve dönüş** |
+| [![MB-H](videolar/onizleme/mbh_guvenli_kokuyu_secti.gif)](videolar/mbh_guvenli_kokuyu_secti.mp4) | [![Pusula E3](videolar/onizleme/pusula_e3_menzile_girdi.gif)](videolar/pusula_e3_menzile_girdi.mp4) |
+| **Modül seçimi (tuzak bölümü)** | |
+| [![MBH-A3](videolar/onizleme/mbha3_tuzak_bolgesi.gif)](videolar/mbha3_tuzak_bolgesi.mp4) | |
+
+Tüm videolar:
+
+| Çalışma | Video | Ne gösteriyor |
+|---|---|---|
+| A1 kaçış (Male CNS devresi) | [gerçek tehdit](videolar/a1_malecns_gercek_tehdit_kacti.mp4) · [kaçırılan tehdit](videolar/a1_malecns_kacirilan_tehdit.mp4) · [sahte deneme](videolar/a1_malecns_sahte_deneme.mp4) | Yaklaşan cisimden kaçış; kaçırılan bir tehdit; zararsız cisme yanlış alarm |
+| A1 kaçış (karıştırılmış kontrol) | [gerçek tehdit](videolar/a1_karistirilmis_gercek_tehdit_kacti.mp4) · [kaçırılan tehdit](videolar/a1_karistirilmis_kacirilan_tehdit.mp4) · [sahte deneme](videolar/a1_karistirilmis_sahte_deneme.mp4) | Aynı durumlar, bağlantıları karıştırılmış devrede |
+| MB-H iki denemelik öğrenme | [güvenli kokuyu seçti](videolar/mbh_guvenli_kokuyu_secti.mp4) · [cezalı kokuyu seçti](videolar/mbh_cezali_kokuyu_secti.mp4) | İki cezadan sonra test; doğru ve yanlış seçim örneği |
+| B2c pusula (E3) | [menzile girdi](videolar/pusula_e3_menzile_girdi.mp4) · [menzile giremedi](videolar/pusula_e3_menzile_giremedi.mp4) | Yol entegrasyonuyla hedefe dönüş; başarılı ve başarısız örnek |
+| MBH-A3 modül seçimi | [tuzak bölgesi](videolar/mbha3_tuzak_bolgesi.mp4) · [güvenli bölge](videolar/mbha3_guvenli_bolge.mp4) | Tehlike kokusu bölgesinde kaçış modülüne geçiş |
+
+Videolar yalnız davranışı gösterir; bağlantı haritası ya da koku tablosu içermez. Devreler Male CNS v1.0'dan (CC BY 4.0), koku yanıtları DoOR.data'dan (CC BY-SA 4.0) gelir; atıflar aşağıdadır.
 
 ## Açık sorunlar (özet; ayrıntı `docs/04_acik_sorunlar.md`)
 
