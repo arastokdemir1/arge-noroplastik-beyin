@@ -134,3 +134,26 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 - Ağ sayısı 21–23; aynı koku çiftinden en çok 4 ağ.
 - Tek doz, tek ajan kolu, tek görev.
 - Bundan önceki çalışmada (Ç4) aynı yönde bir ödünleşim görüldü; Ç5 bunu daha büyük etki ve daha iyi kapıyla yineledi, giderilmedi.
+
+## 6. Ç6: Ç5'in yeni ağlarda tekrarı (sınırda, kanıt zayıf)
+
+**Soru.** Ç5'teki kapılı kazanç ve onun ödünleşimi, hiç kullanılmamış yeni ağlarda yeniden görülüyor mu? Bu çalışmaya ikinci bir güvenlik kapısı da eklendi.
+
+**Sonuç (ön kayıtlı; 35 yeni ağ kapıdan geçti).**
+
+| Ölçü | Değişim | Not |
+|---|---|---|
+| Görev başarısı (G) | **+0.193** | Ç5 ile aynı büyüklükte; 32 ağın 30'unda pozitif; tek yönlü işaret testi p < 10⁻⁷ |
+| Güvenli hedef payı (H) | **−0.029** | izin verilen düşüş payı −0.03; payın yalnız 0.0007 içinde |
+| Rastgele ajan kontrolü (G) | +0.018 | kazanç, ajanın gerçekten öğrenmesine bağlı |
+
+- **Karar satırı: KÜMELENMEYE DUYARLI, KANIT ZAYIF.** Ağ düzeyinde koşullar sağlandı. Ama 12 koku çiftinden herhangi biri (7 ayrı durumda) çıkarılınca güvenli hedef payı izin verilen düşüşün altına iniyor. Sonuç bu yüzden "işe yarıyor" sayılmaz.
+- Kazanç sağlam ve tekrarlandı. Güvenli hedef bedeli Ç5'tekinin yaklaşık yarısı, ama ölçüm gürültüsü bu farkı ayırt etmeye yetmiyor.
+
+**Ne iddia edilemez.**
+- İkinci güvenlik kapısı hiç ağ elemedi. Bu yüzden onun işe yarayıp yaramadığı hakkında hiçbir şey söylenemez.
+- Ç5 ve Ç6 birleştirilerek tek bir anlamlılık değeri hesaplanmadı.
+- Bedelin Ç5'e göre küçülmesinin nedeni (yeni ağlar, yeni koku çiftleri) ayırt edilemez.
+- Tek doz, tek ajan kolu, tek görev.
+- Sıradaki adım: kazancı koruyup bu küçük bedeli sıfırlamayı hedefleyen ayrı bir deney (Ç7) hazırlanıyor.
+

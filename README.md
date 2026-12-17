@@ -38,6 +38,7 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 | MBH-A3, modül seçimi | Koşullu taban eklenince doğru modül seçimi artıyor (6/6 yeni ağda pozitif, p = 0.016); görev çözüldü denemez |
 | B2c, pusula | Işık düzeltmesi pusula hatasını yarıya indirdi (15.1° → 6.6°); ev dönüş ölçütü "sınırda", geçmedi |
 | Ç5, kapılı kazanç | Kapılı kazanç hedef kaçışını artırıyor (+0.19) ama güvenli hedef payı düşüyor: **ödünleşim**, "işe yarıyor" değil |
+| Ç6, yeni ağlarda tekrar | Kazanç yeni 35 ağda aynı büyüklükte tekrarlandı (+0.19); güvenli hedef bedeli sınırda (−0.029, pay −0.03): **kanıt zayıf** |
 
 ![A1 kaçış: gerçek devre ve kontroller](gorseller/a1_kacis_malecns.png)
 
