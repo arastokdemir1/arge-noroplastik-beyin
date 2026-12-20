@@ -26,7 +26,7 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 | B1 | Refleks (yaklaşan cisimden kaçış) | Gerçek devre kural yazılmadan karıştırılmış kontrolden iyi; mutlak başarı düşük |
 | B2 | Yön bulma (yol entegrasyonu, eve dönüş) | Pusula iyileştirmesi doğrulandı; sınav ölçütü henüz geçilmedi |
 | B3 | Hafıza (ilişkisel koşullanma) | Mantar cisimciği devresiyle iki denemede ayırt etme geçti; modül seçimiyle birleşimi kısmen |
-| B4 | Plan | Başlanmadı |
+| B4 | Plan | Sınav tasarlandı; ön deneme sırada |
 | B5+ | Hızlı öğrenme, uzman modüller | Başlanmadı |
 
 ## Doğrulanmış sonuçlar (özet; ayrıntı `docs/03_dogrulanmis_sonuclar.md`)
@@ -71,6 +71,10 @@ Videolar yalnız davranışı gösterir; bağlantı haritası ya da koku tablosu
 ## Açık sorunlar (özet; ayrıntı `docs/04_acik_sorunlar.md`)
 
 Tek denemede öğrenme gösterilemedi; kaçış görevinin mutlak başarısı düşük; pusula ev dönüş ölçütünü geçmedi; PFL3 yakın alan davranışı açıklanamadı; kazançlı çareler güvenli hedefi bedel olarak ödüyor; birçok sonuç küçük ağ sayısına (6–23) dayanıyor.
+
+## Tıp ve sinirbilim okuyucusu için
+
+Projenin biyolojik varsayımları, devrelerin memeli karşılıkları, sonuçların biyoloji diliyle açıklaması ve görüş almak istediğimiz açık sorular: [`docs/05_tip_ve_sinirbilim_rehberi.md`](docs/05_tip_ve_sinirbilim_rehberi.md).
 
 ## Bu depoda ne yok?
 
