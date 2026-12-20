@@ -24,6 +24,9 @@ Bu belge, laboratuvarın **çözemediği** ya da **yanlış çıkan** şeyleri l
 - Koku çiftine özgü kazanç (Ç4, Ç5): tuzaktan kaçış tutarlı artıyor, güvenli hedefe varış izin verilen payın altında düşüyor. İki ağda kayıp büyük.
 - Kapı bunu gidermedi; kapının dışında kalan ağlarda ne olduğu ölçülmedi.
 - Yeni koku türlerine genelleme sınanamadı: "zayıf kodlayan" ve "uygun" ağ katmanları pratikte belirli koku sınıflarına denk geliyor.
+- Ç6 (yeni ağlarda tekrar): bedel yaklaşık yarıya indi ama izin verilen payın tam sınırında kaldı; kanıt zayıf.
+- Ç7 (koku kodlamasını ayırma): davranışsız ön ölçümde kazanç, iki kokunun sinir kodlarını birbirine yaklaştırıyor. Ama denenen iki çare (bastırıcı geri bildirimi artırmak, kazanç dozunu düşürmek) bunu düzeltmedi; çalışma büyük deneye geçmeden kapandı.
+- Ç8 (öğrenme kuralı, sürüyor): ceza öğrenmesi, güvenli kokunun da kullandığı hücrelere yazılmıyor. Davranışsız ön denemede güvenli kokuya taşma kapandı ve asıl öğrenmenin yaklaşık %90'ı korundu. Davranış sonucu henüz yok. 200 yeni ağlık ön kayıtlı deney çalışıyor. Ölçüt, sahte iyileşmeye karşı önceden sınandı; yakalama gücü 0.75–0.90 aralığında, yani önceden hedeflenen 0.80'in altında kalabilir.
 
 ## 5. Modül seçimi ve görev başarısı
 - Doğru modül seçimi artıyor ama tuzaktan çıkış oranı ağlar arasında çok değişken ve çarpışmalar çok; "görev çözüldü" denemez.
