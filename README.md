@@ -26,7 +26,7 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 | B1 | Refleks (yaklaşan cisimden kaçış) | Gerçek devre kural yazılmadan karıştırılmış kontrolden iyi; mutlak başarı düşük |
 | B2 | Yön bulma (yol entegrasyonu, eve dönüş) | Pusula iyileştirmesi doğrulandı; sınav ölçütü henüz geçilmedi |
 | B3 | Hafıza (ilişkisel koşullanma) | Mantar cisimciği devresiyle iki denemede ayırt etme geçti; modül seçimiyle birleşimi kısmen |
-| B4 | Plan | Sınav tasarlandı; ön deneme sırada |
+| B4 | Plan | En küçük sınav geçti (küçük labirent, konum hazır verildi) |
 | B5+ | Hızlı öğrenme, uzman modüller | Başlanmadı |
 
 ## Doğrulanmış sonuçlar (özet; ayrıntı `docs/03_dogrulanmis_sonuclar.md`)
@@ -39,6 +39,9 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 | B2c, pusula | Işık düzeltmesi pusula hatasını yarıya indirdi (15.1° → 6.6°); ev dönüş ölçütü "sınırda", geçmedi |
 | Ç5, kapılı kazanç | Kapılı kazanç hedef kaçışını artırıyor (+0.19) ama güvenli hedef payı düşüyor: **ödünleşim**, "işe yarıyor" değil |
 | Ç6, yeni ağlarda tekrar | Kazanç yeni 35 ağda aynı büyüklükte tekrarlandı (+0.19); güvenli hedef bedeli sınırda (−0.029, pay −0.03): **kanıt zayıf** |
+| Ç8, öğrenme kuralı | Ceza güvenli kokunun hücrelerine yazılmayınca kazanç korundu (+0.19), güvenli hedef bedeli kalktı (+0.005); 97 yeni ağ |
+| B4, plan | Küçük labirentte sapma ve değer düşürme testlerini 16 yeni ağda tam geçti; kontroller düştü. Konum hazır verildi, mekanizma tasarımla verildi |
+| B2D, son 3 cm kuralı | Ev dönüş hatası 3.12 → 2.73 cm; önceden istenen 0.5 cm iyileşme tutmadı |
 
 ![A1 kaçış: gerçek devre ve kontroller](gorseller/a1_kacis_malecns.png)
 
@@ -70,7 +73,7 @@ Videolar yalnız davranışı gösterir; bağlantı haritası ya da koku tablosu
 
 ## Açık sorunlar (özet; ayrıntı `docs/04_acik_sorunlar.md`)
 
-Tek denemede öğrenme gösterilemedi; kaçış görevinin mutlak başarısı düşük; pusula ev dönüş ölçütünü geçmedi; PFL3 yakın alan davranışı açıklanamadı; kazançlı çareler güvenli hedefi bedel olarak ödüyor; birçok sonuç küçük ağ sayısına (6–23) dayanıyor.
+Tek denemede öğrenme gösterilemedi; kaçış görevinin mutlak başarısı düşük; pusula ev dönüş ölçütünü geçmedi; PFL3 yakın alan davranışı açıklanamadı; kazançlı çarelerdeki güvenli hedef bedeli Ç8'de kalktı ama yalnız kapıdan geçen ağlarda ölçüldü; plan yalnız küçük labirentte ve hazır konumla sınandı; birçok sonuç küçük ağ sayısına (6–23) dayanıyor.
 
 ## Tıp ve sinirbilim okuyucusu için
 

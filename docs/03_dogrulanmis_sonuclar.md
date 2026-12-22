@@ -157,3 +157,61 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 - Tek doz, tek ajan kolu, tek görev.
 - Sıradaki adım: kazancı koruyup bu küçük bedeli sıfırlamayı hedefleyen ayrı bir deney (Ç7) hazırlanıyor.
 
+
+## 7. Ç8: ceza öğrenmesini güvenli kokunun hücrelerine yazmamak (başarılı)
+
+**Soru.** Ç5 ve Ç6'daki bedel (güvenli hedefe varışta küçük düşüş), cezanın güvenli kokuyla ortak kullanılan Kenyon hücrelerine de yazılmasından mı geliyor? Ç8'de ceza sırasında bu ortak hücrelerdeki sinaps zayıflaması (KC→MBON uzun süreli baskılanması) engellendi.
+
+**Sonuç (ön kayıtlı; 200 yeni ağ listelendi, 97'si önceden yazılı kapıdan geçti).**
+
+| Ölçü | Değişim | Not |
+|---|---|---|
+| Görev başarısı (G) | **+0.193** | 80 ağda pozitif, 8 ağda negatif; tek yönlü işaret testi p ≈ 5 × 10⁻¹⁵ |
+| Güvenli hedef payı (H) | **+0.005** | Ç5'te −0.056, Ç6'da −0.029 idi; bedel kayboldu |
+| Zararlı yön ölçüsü θ | −0.07 | önceden yazılı zarar sınırı 0.20'nin altında olduğu kanıtlandı (p ≈ 3 × 10⁻⁵) |
+| Rastgele ajan kontrolü (G) | +0.005 | kazanç ajanın gerçekten öğrenmesine bağlı |
+
+- **Karar satırı 1 (önceden yazılı birincil satır) karşılandı.** Herhangi bir koku çifti çıkarıldığında da sonuç değişmiyor (15 çiftin 13'ünde kazanç pozitif).
+- Güç notu: önceden hesaplanan yakalama gücü 0.75–0.90 idi, hedeflenen 0.80'in altında kalabiliyordu; sonuç olumlu çıktığı için bu yalnız kapsam bilgisidir.
+- Bir sahte-iyileşme denetim eşiği, gerçek veri görülmeden önce ve açıkça kayıt altına alınarak gevşetildi.
+
+**Ne iddia edilemez.**
+- Kapıdan geçmeyen 103 ağda ne olduğu ölçülmedi.
+- Tek doz, tek ajan kolu, tek görev; yeni koku türlerine genelleme yok.
+- Bedelin kaybolmasını tam olarak bu kurala bağlamak için ayrı bir kol (aynı ağlarda eski kural) yoktu; Ç5/Ç6 ile fark ağ örneği farkından da gelebilir.
+
+## 8. B4: plan yapma, en küçük sınav (geçti, dar kapsamla)
+
+**Soru.** Ajan küçük bir labirentte (1) bilinen yol kapanınca dolambaçlı yolu bulabiliyor mu (Tolman sapma testi) ve (2) bir hedefin değeri düşünce o hedefe gitmeyi bırakıyor mu (değer düşürme testi)?
+
+**Mekanizma.** Hedeften geriye doğru yayılan bir atım dalgası en kısa yolu çiziyor (Ponulak ve Hopfield 2013'ün önerdiği memeli hipokampus modeli). Ajan labirentin haritasını keşifle öğreniyor; hedefin değeri ödülle güncelleniyor.
+
+**Sonuç (ön kayıtlı; daha önce hiç kullanılmamış 16 ağ).**
+
+| Kol | Sapma başarısı | Değer düşürmeye uyum |
+|---|---|---|
+| **Tam ajan** | **1.00** | **1.00** |
+| Haritası karıştırılmış | 0.47 | 1.00 |
+| Değeri dondurulmuş | 1.00 | 0.00 |
+| Plansız (yalnız alışkanlık) | 0.37 | 0.09 |
+| Rastgele | 0.34 | 0.06 |
+
+- Tam ajan, karşılaştırılan dört temel koldan da her iki ölçüde ayrıldı (9 test, Holm düzeltmesiyle hepsi anlamlı).
+- Harita bozulunca sapma, değer dondurulunca değer düşürme bozuluyor: iki parçanın ayrı işler gördüğünü gösteriyor (betimsel).
+- İlk ön deneme düştü: başlangıç ayarı yüzünden az ziyaret edilen hücreler sahte hedef gibi davrandı. Bu teşhis edilip düzeltildi, sonra yeni bir ön deneme ve yeni ağlarla sınandı. Bu bir sonuç-sonrası tasarım değişikliğidir ve kayıtlıdır.
+
+**Ne iddia edilemez.**
+- Labirent küçük; tavan etkisi var (harita öğrenmeli ve ideal haritalı kollar ayırt edilemiyor).
+- Ajana konumu hazır verildi; kendi pusulasından hesaplamadı.
+- Dalga mekanizması tasarımla verildi, kendiliğinden ortaya çıkmadı. Memeli beyninden esinlidir; sinekte bu tür bir planlayıcının karşılığı zayıftır.
+- "Tek görüşte öğrenme" iddiası yoktur.
+
+## 9. B2D: pusula ile eve dönüşte "son 3 cm" kuralı (yeterli değil)
+
+**Soru.** Yuvaya uzakta sinek devresi (PFL3) yön verirken, son 3 cm'de basit bir "yuvaya dön" kuralı eklemek eve dönüş hatasını belirgin biçimde düşürür mü?
+
+**Sonuç (ön kayıtlı; 12 yeni ağ).**
+- Ev dönüş hatası 3.12 cm → **2.73 cm**; 12 ağın 10'unda düştü (p ≈ 0.001). Bileşen ölçütü (≤ 2.74 cm, ≥ 10/12 ağ) kıl payı karşılandı.
+- Ama önceden yazılan "üstünlük" şartı (en az 0.5 cm iyileşme) tutmadı: iyileşme 0.30 cm. **Resmî karar: üstün değil.**
+- İlk aşamada (davranışsız) yakın alan ölçüsü belirsiz bantta kaldı (0.69; devam eşiği 0.80). Devam kararı laboratuvar yöneticisi tarafından verildi. Sentetik denetim, bu eşiğin kusursuz pusulada bile ulaşılamaz olduğunu gösterdi.
+- Bir sentetik denetim eşiği, denetim düştükten sonra (gerçek veri görülmeden) sıkılaştırıldı; kayıtlıdır.

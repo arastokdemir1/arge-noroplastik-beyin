@@ -19,6 +19,7 @@ Bu belge, laboratuvarın **çözemediği** ya da **yanlış çıkan** şeyleri l
 - En iyi kol (E4×3) 3.12 cm; ölçüt ≤ 2.74 cm, ≥ 10/12 ağ (8/12 geçti). Kusursuz pusula bile 2.26 cm verdiği için hatanın büyük kısmı pusula dışında: yol tümleci ve gidiş yolu.
 - Düzeltme haritası, devrenin "düz yüksek etkinlik" durumuna kaçtığı nadir dizilerde kırılgan (kaçak, işaretli koşullarda dizilerin yaklaşık %7'sinde). Kaçağın kökü kapatılmadı; "bilinen sınır" olarak kayıtlı.
 - **PFL3 yakın alan:** yuvaya yakın alanda dönüş komutunun işaretinin yuvayı göstermesi, ölçek değiştirilince bozuldu (beklenen dönüş işaretinin yuvayla uyumu yaklaşık 0.86'dan 0.48'e, yani yazı-turaya düştü), uzak alanda sorun yok. Bir aday açıklama komut katmanında doyma, ama bu koşu doymayı desen kaybından ayırt etmiyor. **Açık sorun; bu dal şimdilik kapatıldı.**
+- **Son 3 cm kuralı (B2D):** hata 3.12 → 2.73 cm'ye indi, ama önceden istenen 0.5 cm iyileşme tutmadı. Pusuladan kaynaklanan kalan pay tahmin edilenden büyük (0.86 yerine 1.28 cm); kaynağı sınanmadı.
 
 ## 4. Kazançlı çareler güvenli hedefi bedel ödüyor
 - Koku çiftine özgü kazanç (Ç4, Ç5): tuzaktan kaçış tutarlı artıyor, güvenli hedefe varış izin verilen payın altında düşüyor. İki ağda kayıp büyük.
@@ -26,7 +27,7 @@ Bu belge, laboratuvarın **çözemediği** ya da **yanlış çıkan** şeyleri l
 - Yeni koku türlerine genelleme sınanamadı: "zayıf kodlayan" ve "uygun" ağ katmanları pratikte belirli koku sınıflarına denk geliyor.
 - Ç6 (yeni ağlarda tekrar): bedel yaklaşık yarıya indi ama izin verilen payın tam sınırında kaldı; kanıt zayıf.
 - Ç7 (koku kodlamasını ayırma): davranışsız ön ölçümde kazanç, iki kokunun sinir kodlarını birbirine yaklaştırıyor. Ama denenen iki çare (bastırıcı geri bildirimi artırmak, kazanç dozunu düşürmek) bunu düzeltmedi; çalışma büyük deneye geçmeden kapandı.
-- Ç8 (öğrenme kuralı, sürüyor): ceza öğrenmesi, güvenli kokunun da kullandığı hücrelere yazılmıyor. Davranışsız ön denemede güvenli kokuya taşma kapandı ve asıl öğrenmenin yaklaşık %90'ı korundu. Davranış sonucu henüz yok. 200 yeni ağlık ön kayıtlı deney çalışıyor. Ölçüt, sahte iyileşmeye karşı önceden sınandı; yakalama gücü 0.75–0.90 aralığında, yani önceden hedeflenen 0.80'in altında kalabilir.
+- Ç8 (öğrenme kuralı): ceza öğrenmesini güvenli kokunun da kullandığı hücrelere yazmamak, 97 yeni ağda kazancı korudu ve güvenli hedef bedelini kaldırdı (ayrıntı `docs/03` §7). Açık kalan: kapı dışı ağlar ölçülmedi; tek doz ve tek görev.
 
 ## 5. Modül seçimi ve görev başarısı
 - Doğru modül seçimi artıyor ama tuzaktan çıkış oranı ağlar arasında çok değişken ve çarpışmalar çok; "görev çözüldü" denemez.
@@ -40,7 +41,8 @@ Bu belge, laboratuvarın **çözemediği** ya da **yanlış çıkan** şeyleri l
 - Sonuçlar simülasyondadır; gerçek bir sinekle ya da fiziksel bir bedenle karşılaştırılmadı.
 
 ## 7. Henüz yapılmayanlar
-- Plan (B4) ve hızlı öğrenme (B5) basamakları.
+- Plan basamağının (B4) büyük labirentlerde ve ajanın kendi pusulasıyla sınanması; hızlı öğrenme (B5).
+- Hafıza, pusula ve planın tek ajanda birlikte çalıştığının gösterilmesi (birleşik ajan; planlanıyor).
 - Uzun karanlıkta (≥ 20 s) ipuçsuz eve dönüş.
 - Çekirdek ile uzman modül arasındaki arayüzün gerçek bir modülle sınanması.
 - Daha büyük ağ ölçekleri.
