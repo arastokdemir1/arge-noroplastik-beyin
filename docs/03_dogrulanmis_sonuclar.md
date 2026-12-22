@@ -42,7 +42,7 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 
 **Soru.** Mantar cisimciği devresi (koku kodlayan Kenyon hücreleri → çıkış nöronları, dopamin ile değişen sinapslar) iki ceza denemesinden sonra cezalı kokuyu güvenli kokudan ayırt edebiliyor mu?
 
-**Kurulum.** Devre Male CNS'ten çıkarıldı. İki koku (biri iki kez cezayla eşleşir), okuma yalnız hızlı bölmelerin 10 çıkış nöronundan. Üç kol: öğrenen, eşleşmemiş (aynı koku ve ceza, farklı zamanlarda), eğitimsiz. 10 ağ × 4 koku çifti. Ön kayıt koşudan önce hash'lendi; değerlendirme havuzu daha önce hiç kullanılmadı.
+**Kurulum.** Devre Male CNS'ten çıkarıldı. İki koku (biri iki kez cezayla eşleşir), okuma yalnız hızlı bölmelerin 10 çıkış nöronundan. Üç kol: öğrenen, eşleşmemiş (aynı koku ve ceza, farklı zamanlarda), eğitimsiz. 10 koku grubu × 4 koku çifti, tek devre. Ön kayıt koşudan önce hash'lendi; değerlendirme havuzu daha önce hiç kullanılmadı.
 
 **Sonuç (ön kayıtlı birincil ölçüt GEÇTİ).**
 
@@ -52,7 +52,7 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 | Eşleşmemiş | −0.03 | −0.03 | −0.03 |
 | Eğitimsiz | −0.03 | −0.03 | −0.03 |
 
-- Öğrenen kol 10/10 ağda önde (en küçük ulaşılabilir p = 1/1024, iki karşılaştırmada).
+- Öğrenen kol 10/10 koku grubunda önde (en küçük ulaşılabilir p = 1/1024, iki karşılaştırmada). *Düzeltme (22 Aralık 2026):* önce "10 ağ" yazmıştık. Devre hepsinde aynıdır; değişen dörtlü koku çifti grubu ve tohumlardır. Sonuç yeni kokulara genellemeyi gösterir, yeni beyinlere değil.
 - İkincil üç ölçüt de geçti: cezalı kokuya yanıt düşüşü ortalama %26 (eşik ≥ %20), 1. denemeden sonra PI 0.56, bütün çıkış nöronları okununca PI 0.93.
 - Güvenlik: sınırlayıcı olay yok; kontrollerde ağırlık değişimi tam sıfır.
 
@@ -162,11 +162,13 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 
 **Soru.** Ç5 ve Ç6'daki bedel (güvenli hedefe varışta küçük düşüş), cezanın güvenli kokuyla ortak kullanılan Kenyon hücrelerine de yazılmasından mı geliyor? Ç8'de ceza sırasında bu ortak hücrelerdeki sinaps zayıflaması (KC→MBON uzun süreli baskılanması) engellendi.
 
-**Sonuç (ön kayıtlı; 200 yeni ağ listelendi, 97'si önceden yazılı kapıdan geçti).**
+**Sonuç (ön kayıtlı; 200 yeni koşu birimi listelendi, 97'si önceden yazılı kapıdan geçti).**
+
+> **Düzeltme (22 Aralık 2026).** Bu 97 birim, 97 bağımsız beyin değildir. Koku öğrenen devre hepsinde aynıdır; değişen koku çifti ve rastgele tohumlardır. Bağımsız birim olarak **15 koku çifti** alınınca kazanç +0.155'tir, 13 çiftte pozitiftir (tek yönlü p ≈ 1.2 × 10⁻⁴). Etki sürüyor, ama kanıt ilk yazdığımızdan küçük.
 
 | Ölçü | Değişim | Not |
 |---|---|---|
-| Görev başarısı (G) | **+0.193** | 80 ağda pozitif, 8 ağda negatif; tek yönlü işaret testi p ≈ 5 × 10⁻¹⁵ |
+| Görev başarısı (G) | **+0.193** | 80 birimde pozitif, 8 birimde negatif; birim düzeyinde p ≈ 5 × 10⁻¹⁵, ama birimler bağımsız değil (yukarıdaki düzeltme) |
 | Güvenli hedef payı (H) | **+0.005** | Ç5'te −0.056, Ç6'da −0.029 idi; bedel kayboldu |
 | Zararlı yön ölçüsü θ | −0.07 | önceden yazılı zarar sınırı 0.20'nin altında olduğu kanıtlandı (p ≈ 3 × 10⁻⁵) |
 | Rastgele ajan kontrolü (G) | +0.005 | kazanç ajanın gerçekten öğrenmesine bağlı |
@@ -176,7 +178,9 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 - Bir sahte-iyileşme denetim eşiği, gerçek veri görülmeden önce ve açıkça kayıt altına alınarak gevşetildi.
 
 **Ne iddia edilemez.**
-- Kapıdan geçmeyen 103 ağda ne olduğu ölçülmedi.
+- Kapıdan geçmeyen 103 birimde ne olduğu ölçülmedi.
+- Kural, hangi kokunun güvenli olduğunu cezadan önce biliyordu. Gerçek bir hayvan bunu bilemez; bu yüzden sonuç bir **üst sınır** olarak okunmalıdır.
+- Hafıza görev sırasında öğrenmiyordu: ceza önceden verildi, görevde kayıtlı yanıtlar kullanıldı.
 - Tek doz, tek ajan kolu, tek görev; yeni koku türlerine genelleme yok.
 - Bedelin kaybolmasını tam olarak bu kurala bağlamak için ayrı bir kol (aynı ağlarda eski kural) yoktu; Ç5/Ç6 ile fark ağ örneği farkından da gelebilir.
 
@@ -193,10 +197,10 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 | **Tam ajan** | **1.00** | **1.00** |
 | Haritası karıştırılmış | 0.47 | 1.00 |
 | Değeri dondurulmuş | 1.00 | 0.00 |
-| Plansız (yalnız alışkanlık) | 0.37 | 0.09 |
+| Plan dalgası kapalı | 0.37 | 0.09 |
 | Rastgele | 0.34 | 0.06 |
 
-- Tam ajan, karşılaştırılan dört temel koldan da her iki ölçüde ayrıldı (9 test, Holm düzeltmesiyle hepsi anlamlı).
+- Tam ajan, önceden yazılı 9 karşılaştırmanın hepsinde ayrıldı (Holm düzeltmesiyle). Her kol her ölçüde ayrılmadı: haritası karıştırılmış kol değer düşürmede, değeri dondurulmuş kol sapmada tam ajanla eşitti.
 - Harita bozulunca sapma, değer dondurulunca değer düşürme bozuluyor: iki parçanın ayrı işler gördüğünü gösteriyor (betimsel).
 - İlk ön deneme düştü: başlangıç ayarı yüzünden az ziyaret edilen hücreler sahte hedef gibi davrandı. Bu teşhis edilip düzeltildi, sonra yeni bir ön deneme ve yeni ağlarla sınandı. Bu bir sonuç-sonrası tasarım değişikliğidir ve kayıtlıdır.
 

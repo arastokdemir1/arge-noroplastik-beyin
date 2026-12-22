@@ -121,7 +121,7 @@ flowchart LR
 
 **Sonuç (MB-H).**
 
-- İki ceza denemesinden sonra benzetilmiş sinek cezalı kokudan kaçınıp güvenli kokuyu seçiyor (tercih puanı 0.84; kontrollerde −0.03; 10 ağın 10'unda).
+- İki ceza denemesinden sonra benzetilmiş sinek cezalı kokudan kaçınıp güvenli kokuyu seçiyor (tercih puanı 0.84; kontrollerde −0.03; aynı devrede 10 koku grubunun 10'unda).
 - **Eşleşmemiş kontrol** (aynı koku ve ceza, ama farklı zamanlarda) öğrenmiyor. Yani öğrenme ilişkisel; yalnız cezaya maruz kalmaktan gelmiyor.
 - **Tek denemede öğrenme gösterilemedi.** Gerçek sinekler tek bir koku–şok eşleşmesinden sonra da belirgin ayırt etme gösterebilir.
 

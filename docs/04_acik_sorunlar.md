@@ -27,7 +27,7 @@ Bu belge, laboratuvarın **çözemediği** ya da **yanlış çıkan** şeyleri l
 - Yeni koku türlerine genelleme sınanamadı: "zayıf kodlayan" ve "uygun" ağ katmanları pratikte belirli koku sınıflarına denk geliyor.
 - Ç6 (yeni ağlarda tekrar): bedel yaklaşık yarıya indi ama izin verilen payın tam sınırında kaldı; kanıt zayıf.
 - Ç7 (koku kodlamasını ayırma): davranışsız ön ölçümde kazanç, iki kokunun sinir kodlarını birbirine yaklaştırıyor. Ama denenen iki çare (bastırıcı geri bildirimi artırmak, kazanç dozunu düşürmek) bunu düzeltmedi; çalışma büyük deneye geçmeden kapandı.
-- Ç8 (öğrenme kuralı): ceza öğrenmesini güvenli kokunun da kullandığı hücrelere yazmamak, 97 yeni ağda kazancı korudu ve güvenli hedef bedelini kaldırdı (ayrıntı `docs/03` §7). Açık kalan: kapı dışı ağlar ölçülmedi; tek doz ve tek görev.
+- Ç8 (öğrenme kuralı): ceza öğrenmesini güvenli kokunun da kullandığı hücrelere yazmamak, 15 koku çiftinin 13'ünde kazanç verdi ve güvenli hedef bedelini kaldırdı (ayrıntı ve düzeltme `docs/03` §7). Açık kalan: kural güvenli kokuyu önceden biliyordu; hafıza görev sırasında öğrenmiyordu; kapı dışı birimler ölçülmedi; tek doz ve tek görev.
 
 ## 5. Modül seçimi ve görev başarısı
 - Doğru modül seçimi artıyor ama tuzaktan çıkış oranı ağlar arasında çok değişken ve çarpışmalar çok; "görev çözüldü" denemez.

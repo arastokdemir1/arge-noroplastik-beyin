@@ -34,12 +34,12 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 | Çalışma | Tek cümlelik sonuç |
 |---|---|
 | A1, kaçış refleksi | Gerçek devre, bağlantıları karıştırılmış kontrolden anlamlı iyi (Male CNS: kaçış 0.71'e karşı 0.51); ama mutlak başarı el yazımı kuralın (0.91) altında ve "ayarsız" iddia geçersiz |
-| MB-H, hızlı öğrenme | İki cezadan sonra ayırt etme birincil ölçütü geçti (tercih puanı 0.84; kontroller −0.03; 10/10 ağ); tek denemede gösterilemedi |
+| MB-H, hızlı öğrenme | İki cezadan sonra ayırt etme birincil ölçütü geçti (tercih puanı 0.84; kontroller −0.03; aynı devrede 10/10 koku grubu); tek denemede gösterilemedi |
 | MBH-A3, modül seçimi | Koşullu taban eklenince doğru modül seçimi artıyor (6/6 yeni ağda pozitif, p = 0.016); görev çözüldü denemez |
 | B2c, pusula | Işık düzeltmesi pusula hatasını yarıya indirdi (15.1° → 6.6°); ev dönüş ölçütü "sınırda", geçmedi |
 | Ç5, kapılı kazanç | Kapılı kazanç hedef kaçışını artırıyor (+0.19) ama güvenli hedef payı düşüyor: **ödünleşim**, "işe yarıyor" değil |
 | Ç6, yeni ağlarda tekrar | Kazanç yeni 35 ağda aynı büyüklükte tekrarlandı (+0.19); güvenli hedef bedeli sınırda (−0.029, pay −0.03): **kanıt zayıf** |
-| Ç8, öğrenme kuralı | Ceza güvenli kokunun hücrelerine yazılmayınca kazanç korundu (+0.19), güvenli hedef bedeli kalktı (+0.005); 97 yeni ağ |
+| Ç8, öğrenme kuralı | Ceza güvenli kokunun hücrelerine yazılmayınca kazanç korundu (+0.19), güvenli hedef bedeli kalktı (+0.005). Bağımsız birim 15 koku çifti (13'ünde pozitif); kural güvenli kokuyu önceden biliyordu, üst sınır sayılmalı |
 | B4, plan | Küçük labirentte sapma ve değer düşürme testlerini 16 yeni ağda tam geçti; kontroller düştü. Konum hazır verildi, mekanizma tasarımla verildi |
 | B2D, son 3 cm kuralı | Ev dönüş hatası 3.12 → 2.73 cm; önceden istenen 0.5 cm iyileşme tutmadı |
 
@@ -102,7 +102,7 @@ ArGe is a small research lab building a **spiking, local-learning, LLM-free** ar
 
 **What has been verified (details in `docs/03_dogrulanmis_sonuclar.md`, in Turkish):**
 - *Escape reflex:* a circuit extracted from real connectomes escapes looming objects better than degree-preserving shuffled controls without hand-written rules (Male CNS: 0.71 vs 0.51 escape rate), but absolute success stays below a hand-written threshold rule (0.91), and the "no tuning" claim fails for Male CNS.
-- *Fast learning in the mushroom body model:* after two punishment trials, discrimination (preference index 0.84 vs −0.03 for controls, 10/10 networks) passed the primary pre-registered criterion; one-trial learning was **not** shown.
+- *Fast learning in the mushroom body model:* after two punishment trials, discrimination (preference index 0.84 vs −0.03 for controls, 10/10 odour groups on the same circuit) passed the primary pre-registered criterion; one-trial learning was **not** shown.
 - *Module selection:* a conditional baseline improves correct module selection in 6/6 new networks (p = 0.016), but this does not mean the task is solved.
 - *Compass accuracy:* a light-based correction halved the heading error, but the homing criterion was not met ("borderline").
 - *Gated gain:* increases trap escape but lowers safe-goal reaching: reported as a **trade-off**, not as success.
