@@ -219,3 +219,30 @@ Bu belge yalnız **kapanmış** ve sonuç raporu yazılmış çalışmaları iç
 - Ama önceden yazılan "üstünlük" şartı (en az 0.5 cm iyileşme) tutmadı: iyileşme 0.30 cm. **Resmî karar: üstün değil.**
 - İlk aşamada (davranışsız) yakın alan ölçüsü belirsiz bantta kaldı (0.69; devam eşiği 0.80). Devam kararı laboratuvar yöneticisi tarafından verildi. Sentetik denetim, bu eşiğin kusursuz pusulada bile ulaşılamaz olduğunu gösterdi.
 - Bir sentetik denetim eşiği, denetim düştükten sonra (gerçek veri görülmeden) sıkılaştırıldı; kayıtlıdır.
+
+## 10. Kendi konumunu bulan ajanla plan (geçti, soyut benzetimde)
+
+**Soru.** B4'te ajana konumu hazır verilmişti. Ajan konumunu adımlarından ve duvarlardan kendisi hesaplarsa plan yine çalışıyor mu?
+
+**Sonuç (ön kayıtlı; 12 yeni ağ × 4 tekrar).** Ajan, adım ölçeğindeki hatayı duvarlara bakarak düzeltmeyi öğreniyor.
+
+| Kol | Sapma başarısı | Değer düşürmeye uyum | Hedefe varış |
+|---|---|---|---|
+| Adım ölçeği doğru | 1.00 | 1.00 | 1.00 |
+| Adım ölçeği %12 küçük | 1.00 | 1.00 | 0.99 |
+| Adım ölçeği %12 büyük | 1.00 | 1.00 | 1.00 |
+
+**Ne iddia edilemez.**
+- Pusula ve yol tümleci bu sınavda sentetikti; labirentler küçük.
+- Sonuç, duvarı uzaktan ve temiz gören bir duyuya dayanıyor. Duyu menzili hücre boyunun dörtte birine inince sınav **geçilmedi** (varış 0.73).
+
+## 11. Yandan gelen cisimden öne sıçramak (geçti, yalnız benzetimde)
+
+**Soru.** Kaçış devresi yalnız sola ya da sağa sıçrıyor. Yandan gelen cisimde bu, cismin yolu üzerinde kalmak demek. Bu durumda öne sıçramak çarpmayı azaltır mı?
+
+**Sonuç (ön kayıtlı; 4000 yeni cisim, 2988'i tehdit).** Tehdit başına çarpma 0.268 → **0.151**; yandan gelenlerde 0.412 → 0.179. Öteki dört atamada fark aynı büyüklükte (−0.117 ile −0.122 arası); atamalar aynı cisimleri gördüğü için bağımsız tekrar değildir.
+
+**Ne iddia edilemez.**
+- Yönü sinir devresi değil, **elle yazılmış bir kural** seçiyor.
+- Görme gürültüsüz. Büyük ve yavaş cisimlerde çarpma hâlâ yaklaşık 0.70.
+- Labirentteki bedeli ayrıca sınanıyor; kural ana beyne eklenmedi.

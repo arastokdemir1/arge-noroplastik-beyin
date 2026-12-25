@@ -26,8 +26,16 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 | B1 | Refleks (yaklaşan cisimden kaçış) | Gerçek devre kural yazılmadan karıştırılmış kontrolden iyi; mutlak başarı düşük |
 | B2 | Yön bulma (yol entegrasyonu, eve dönüş) | Pusula iyileştirmesi doğrulandı; sınav ölçütü henüz geçilmedi |
 | B3 | Hafıza (ilişkisel koşullanma) | Mantar cisimciği devresiyle iki denemede ayırt etme geçti; modül seçimiyle birleşimi kısmen |
-| B4 | Plan | En küçük sınav geçti (küçük labirent, konum hazır verildi) |
+| B4 | Plan | En küçük sınav geçti; ajan konumunu kendisi hesapladığında da geçti (küçük labirent) |
+| B1–B4 birlikte | Tek beyinde birleşme | Küçük sınav geçti (keşif); büyük birleşik sınav bekliyor |
 | B5+ | Hızlı öğrenme, uzman modüller | Başlanmadı |
+
+## Son durum (25 Aralık 2026; ayrıntı `docs/06_birlesik_beyin_gunlugu.md`)
+
+- **Refleks, yön, hafıza ve plan ilk kez tek beyinde birlikte çalıştı.** Tehlikeli kokuda 14/20 geri dönüş, güvenlide 13/20 hedefe varış; hafıza kapatılınca geri dönüş 0/20. Keşif düzeyinde.
+- **26 başka koku çiftinde** ajan, kokladığı tehlikeli kokudan 166 bölümün 164'ünde döndü; güvenli kokuda 172 bölümün 11'inde boş yere döndü.
+- **Büyük birleşik sınav bekliyor.** Yanlış alarm yüzünden sınavın yakalama gücü yetersiz; eşiği gevşetmek yerine hafızayı düzeltiyoruz.
+- **Yeni aday:** cezayla zayıflayan hücreleri, aynı kokuyu alan ama cezadan etkilenmeyen hücrelere oranlamak, 5 devrede yanıttaki oynamayı yaklaşık 3–4 kat azalttı. Henüz kanıt değil; 208 devrelik sınaması hazırlanıyor.
 
 ## Doğrulanmış sonuçlar (özet; ayrıntı `docs/03_dogrulanmis_sonuclar.md`)
 
@@ -41,6 +49,8 @@ Temel mimari fikir: **doğuştan iskelet + öğrenen eklem yerleri.** Bağlantı
 | Ç6, yeni ağlarda tekrar | Kazanç yeni 35 ağda aynı büyüklükte tekrarlandı (+0.19); güvenli hedef bedeli sınırda (−0.029, pay −0.03): **kanıt zayıf** |
 | Ç8, öğrenme kuralı | Ceza güvenli kokunun hücrelerine yazılmayınca kazanç korundu (+0.19), güvenli hedef bedeli kalktı (+0.005). Bağımsız birim 15 koku çifti (13'ünde pozitif); kural güvenli kokuyu önceden biliyordu, üst sınır sayılmalı |
 | B4, plan | Küçük labirentte sapma ve değer düşürme testlerini 16 yeni ağda tam geçti; kontroller düştü. Konum hazır verildi, mekanizma tasarımla verildi |
+| Kendi konumuyla plan | Ajan konumunu adımlarından ve duvarlardan hesaplayınca da plan testleri 12 yeni ağda geçti (varış ≥ 0.99); kısa menzilli duyuyla geçmedi |
+| Öne sıçrama | Yandan gelen cisimde öne sıçramak çarpmayı 0.27'den 0.15'e indirdi (4000 yeni cisim); yönü elle yazılmış kural seçiyor |
 | B2D, son 3 cm kuralı | Ev dönüş hatası 3.12 → 2.73 cm; önceden istenen 0.5 cm iyileşme tutmadı |
 
 ![A1 kaçış: gerçek devre ve kontroller](gorseller/a1_kacis_malecns.png)
@@ -73,7 +83,7 @@ Videolar yalnız davranışı gösterir; bağlantı haritası ya da koku tablosu
 
 ## Açık sorunlar (özet; ayrıntı `docs/04_acik_sorunlar.md`)
 
-Tek denemede öğrenme gösterilemedi; kaçış görevinin mutlak başarısı düşük; pusula ev dönüş ölçütünü geçmedi; PFL3 yakın alan davranışı açıklanamadı; kazançlı çarelerdeki güvenli hedef bedeli Ç8'de kalktı ama yalnız kapıdan geçen ağlarda ölçüldü; plan yalnız küçük labirentte ve hazır konumla sınandı; birçok sonuç küçük ağ sayısına (6–23) dayanıyor.
+Tek denemede öğrenme gösterilemedi; kaçış görevinin mutlak başarısı düşük; pusula ev dönüş ölçütünü geçmedi; PFL3 yakın alan davranışı açıklanamadı; kazançlı çarelerdeki güvenli hedef bedeli Ç8'de kalktı ama yalnız kapıdan geçen ağlarda ölçüldü; plan yalnız küçük labirentte sınandı; birleşik beyinde hafıza bazı güvenli kokuları tehlikeli sanıyor; birçok sonuç küçük ağ sayısına (6–23) dayanıyor.
 
 ## Tıp ve sinirbilim okuyucusu için
 
@@ -107,4 +117,8 @@ ArGe is a small research lab building a **spiking, local-learning, LLM-free** ar
 - *Compass accuracy:* a light-based correction halved the heading error, but the homing criterion was not met ("borderline").
 - *Gated gain:* increases trap escape but lowers safe-goal reaching: reported as a **trade-off**, not as success.
 
-**Open problems:** one-trial learning, low absolute reflex success, homing criterion, near-field behaviour of a steering population (PFL3), gain/safety trade-offs, small network counts. This repository contains **no source code, parameter files, raw data, or connectome-derived tables**; attribution and licence notes are listed above.
+- *Planning with self-computed position:* detour and devaluation tests passed in 12 new networks (synthetic compass, small mazes).
+
+**In progress (25 December 2026, exploratory):** reflex, navigation, memory and planning ran together in one simulated brain for the first time and passed a small pre-registered test (14/20 returns at the punished odour, 13/20 arrivals at the safe one, 0/20 returns with memory locked). The large integrated exam is on hold because false alarms leave it underpowered. A candidate fix, reading the ratio of punished to unpunished mushroom body output neurons, cut trial-to-trial variability about 3–4 fold in 5 circuits; this is **not yet validated**.
+
+**Open problems:** false alarms to safe odours, one-trial learning, low absolute reflex success, homing criterion, near-field behaviour of a steering population (PFL3), gain/safety trade-offs, small network counts. This repository contains **no source code, parameter files, raw data, or connectome-derived tables**; attribution and licence notes are listed above.

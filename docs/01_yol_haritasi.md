@@ -49,6 +49,8 @@ Duyu ────┤                                                          �
 - **B1:** gerçek devre kuruldu ve kontrolden daha iyi (`03_dogrulanmis_sonuclar.md`, A1). Mutlak başarı düşük; basamak tamamlanmış sayılmıyor.
 - **B2:** sınav tanımı sonradan sıkılaştırıldı (kısa karanlık, dış ipucu, tabanlara göre eşik). Pusula bileşeni doğrulandı ama ev dönüş ölçütü geçilmedi (B2c).
 - **B3:** mantar cisimciğinde iki denemeyle ayırt etme geçti (MB-H); tek denemede öğrenme gösterilemedi. Modül seçimiyle birleşim ilerliyor (MBH-A3) ama görevin tamamı çözülmedi.
-- **B4 ve sonrası:** başlanmadı.
+- **B4:** en küçük sınav geçti; ajan konumunu kendisi hesapladığında da geçti (`03`, bölüm 8 ve 10). Büyük labirent sınanmadı.
+- **Birleştirme:** ilk dört yetenek tek beyinde küçük bir sınavı geçti (`06`, keşif). Büyük birleşik sınav bekliyor.
+- **B5 ve sonrası:** başlanmadı.
 
 Bu tabloda "tamamlandı" diyebileceğimiz bir basamak henüz yok.

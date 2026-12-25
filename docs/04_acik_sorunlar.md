@@ -41,8 +41,16 @@ Bu belge, laboratuvarın **çözemediği** ya da **yanlış çıkan** şeyleri l
 - Sonuçlar simülasyondadır; gerçek bir sinekle ya da fiziksel bir bedenle karşılaştırılmadı.
 
 ## 7. Henüz yapılmayanlar
-- Plan basamağının (B4) büyük labirentlerde ve ajanın kendi pusulasıyla sınanması; hızlı öğrenme (B5).
-- Hafıza, pusula ve planın tek ajanda birlikte çalıştığının gösterilmesi (birleşik ajan; planlanıyor).
+- Plan basamağının (B4) büyük labirentlerde sınanması; hızlı öğrenme (B5).
+- Büyük birleşik sınav: refleks, yön, hafıza ve plan tek ajanda, yeni koku çiftlerinde ve parça çıkarma kontrolleriyle. Küçük sınav geçildi (`06`), büyüğü bekliyor (bölüm 8).
 - Uzun karanlıkta (≥ 20 s) ipuçsuz eve dönüş.
 - Çekirdek ile uzman modül arasındaki arayüzün gerçek bir modülle sınanması.
 - Daha büyük ağ ölçekleri.
+
+## 8. Birleşik beyinde yanlış alarm ve çarpma (güncel darboğaz)
+- Hafıza bazı güvenli kokuları tehlikeli sanıyor ve bu hata birkaç koku çiftinde toplanıyor. Büyük sınavın yakalama gücü bu yüzden yetersiz (%62 ya da %39; istenen %80). Eşik gevşetilmedi, sınav bekliyor.
+- Yanlış alarmın %10'un altında olduğunu göstermeyi amaçlayan ayrı bir sınav **geçilemedi**: üst sınır üçüncü kokuda %14 çıktı. Kalan pay büyük ölçüde tek bir çiftten geliyor; o çift çıkarılmadı.
+- Sekiz okuma biçimi denendi, hiçbiri hedefe ulaşmadı. Zayıf kodlanan cezalı kokuları kaçırma da çözülmedi.
+- 25 Aralık'ta iki hücre grubunu oranlayan yeni bir aday çıktı; yalnız 5 devrede görüldü (`06`, bölüm 4).
+- Bölümlerin yaklaşık beşte biri cisim çarpmasıyla bitiyor.
+- Benzetilmiş bir robot gövdesinde hedefe varış 1.00'den 0.89'a, doğru hedef seçimi 23/24'ten 16/24'e düştü (3 ağ, keşif). Neden ayrılmadı; ayrı sınaması sırada.

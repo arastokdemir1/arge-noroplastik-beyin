@@ -181,7 +181,7 @@ Projenin son aylarındaki asıl sorun bu. Tıp okuyucusu için en ilginç kısı
 | Ç5 | Kazancı yalnız zayıf kodlayan ağlara uygulamak | Kazanç gerçek, ama güvenli kokuya kaçınma bedeli izin verilen sınırın altında: ödünleşim |
 | Ç6 | Aynısını yeni ağlarda tekrar | Bedel yarıya indi, ama tam sınırda; kanıt zayıf |
 | Ç7 | (a) APL inhibisyonunu artırıp kodu seyrekleştirmek, (b) kazanç dozunu düşürmek | İkisi de ortak hücre sorununu çözmedi |
-| **Ç8** (sürüyor) | Ceza sırasında, güvenli kokunun da kullandığı Kenyon hücrelerinde LTD'yi **engellemek** | Davranışsız ön denemede güvenli kokuya taşma kapandı, asıl öğrenmenin ~%90'ı korundu. Davranış sonucu bekleniyor |
+| **Ç8** (bitti) | Ceza sırasında, güvenli kokunun da kullandığı Kenyon hücrelerinde LTD'yi **engellemek** | Kazanç korundu (+0.19), güvenli koku bedeli kalktı. Ama kural güvenli kokuyu önceden biliyordu: üst sınır sayılmalı (`03`, bölüm 7) |
 
 **Ç8'in biyolojik karşılığı var mı?** Bunu bilmiyoruz. Akla gelen adaylar:
 
@@ -191,7 +191,7 @@ Projenin son aylarındaki asıl sorun bu. Tıp okuyucusu için en ilginç kısı
 
 Bu, dışarıdan görüş almak istediğimiz ana sorudur (Bölüm 7, S2).
 
-### 4.6 Plan yapma (B4, başlıyor)
+### 4.6 Plan yapma (B4, en küçük sınav geçti)
 
 **Davranış testleri:**
 
@@ -207,11 +207,11 @@ Klinikte amaca yönelik davranış ile alışkanlık arasındaki bu ayrım, obse
 
 **Model:**
 
-- Benzetilmiş sinek önce labirentin haritasını öğrenecek.
-- Karar anında hedeften geriye doğru yayılan bir atım dalgası (Ponulak ve Hopfield, 2013 modeli) en kısa yolu gösterecek. Kapalı bir yol dalgayı geçirmeyeceği için dolambaç kendiliğinden bulunacak.
+- Benzetilmiş sinek önce labirentin haritasını öğreniyor.
+- Karar anında hedeften geriye doğru yayılan bir atım dalgası (Ponulak ve Hopfield, 2013 modeli) en kısa yolu gösteriyor. Kapalı bir yol dalgayı geçirmediği için dolambaç kendiliğinden bulunuyor.
 - Bu fikir sinekten değil, memeli hipokampus modellerinden alındı.
 
-Deney henüz başlamadı.
+Küçük labirentte iki test de geçti (`03`, bölüm 8 ve 10). Büyük labirent sınanmadı.
 
 ---
 
@@ -294,6 +294,10 @@ Her soruda önce ne gözlediğimizi, sonra neyi sorduğumuzu yazdık. Kısa bir 
 **S7. Plan yapma için en basit biyolojik model.**
 - *Gözlem:* Dalga yayılımı modelini seçtik.
 - *Soru:* Hipokampal preplay / replay literatüründe daha sade ya da daha iyi desteklenen bir mekanizma var mı? Sinekte ileriye dönük bir "rota benzetimi" kanıtı var mı?
+
+**S8. Tehlikeyi hangi hücrelerin oranı söylüyor?**
+- *Gözlem:* Cezayla zayıflayan çıkış nöronlarının yanıtı koklamadan koklamaya oynuyor ve yanlış alarma yol açıyor. Aynı Kenyon hücrelerini dinleyen ama ceza dopamini almayan çıkış nöronlarına oranlayınca oynama 5 devrede yaklaşık 3–4 kat azaldı (`06`, bölüm 4).
+- *Soru:* Sinekte yaklaşma ve kaçınma yönlü çıkış nöronlarının **dengesi** gerçekten böyle mi okunuyor? Bu karşılaştırmayı hangi aşağı akış nöronları yapıyor? Memeli amigdalasında korku ve güvenlik hücreleri arasında benzer bir karşılaştırma biliniyor mu?
 
 ---
 
